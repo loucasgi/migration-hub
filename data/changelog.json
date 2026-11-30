@@ -1,0 +1,191 @@
+[
+  {
+    "date": "2026-11-30",
+    "type": "added",
+    "title": "Initial catalogue import",
+    "detail": "26 tools, 14 migration guides, 12 categories.",
+    "link": null
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Slack (2026)",
+    "detail": "Compare Slack with 1 open-source or self-hostable team chat alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-slack/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Google Analytics (2026)",
+    "detail": "Compare Google Analytics with 2 open-source or self-hostable web analytics alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-google-analytics/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Mailchimp (2026)",
+    "detail": "Compare Mailchimp with 1 open-source or self-hostable email marketing alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-mailchimp/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Calendly (2026)",
+    "detail": "Compare Calendly with 1 open-source or self-hostable scheduling alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-calendly/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Dropbox (2026)",
+    "detail": "Compare Dropbox with 1 open-source or self-hostable file storage & sync alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-dropbox/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Heroku (2026)",
+    "detail": "Compare Heroku with 2 open-source or self-hostable hosting / paas alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-heroku/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Firebase (2026)",
+    "detail": "Compare Firebase with 1 open-source or self-hostable backend-as-a-service alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-firebase/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Auth0 (2026)",
+    "detail": "Compare Auth0 with 1 open-source or self-hostable authentication & identity alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-auth0/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Zapier (2026)",
+    "detail": "Compare Zapier with 1 open-source or self-hostable workflow automation alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-zapier/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Postman (2026)",
+    "detail": "Compare Postman with 1 open-source or self-hostable api clients alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-postman/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Notion (2026)",
+    "detail": "Compare Notion with 1 open-source or self-hostable notes & wikis alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-notion/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Cheaper and self-hosted alternatives to Intercom (2026)",
+    "detail": "Compare Intercom with 1 open-source or self-hostable customer support & chat widgets alternatives: pricing, licenses and server requirements.",
+    "link": "/blog/cheaper-alternatives-to-intercom/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Slack to Mattermost: checklist, costs and trade-offs",
+    "detail": "Move a team from Slack to a self-hosted Mattermost server while keeping channels, users and history where possible.",
+    "link": "/blog/migrating-from-slack-to-mattermost/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Google Analytics to Plausible Analytics: checklist, costs and trade-offs",
+    "detail": "Replace GA4 with a cookieless, privacy-friendly analytics tool that needs no consent banner in many jurisdictions.",
+    "link": "/blog/migrating-from-google-analytics-to-plausible/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Google Analytics to Umami: checklist, costs and trade-offs",
+    "detail": "Move from Google Analytics to a minimal, MIT-licensed analytics tool with very low hosting needs.",
+    "link": "/blog/migrating-from-google-analytics-to-umami/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Mailchimp to listmonk: checklist, costs and trade-offs",
+    "detail": "Stop paying per-contact fees: host your lists and campaigns with listmonk and send through an SMTP or SES provider.",
+    "link": "/blog/migrating-from-mailchimp-to-listmonk/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Calendly to Cal.com: checklist, costs and trade-offs",
+    "detail": "Switch booking pages to Cal.com, either hosted or self-hosted, and keep team round-robin routing.",
+    "link": "/blog/migrating-from-calendly-to-calcom/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Dropbox to Nextcloud: checklist, costs and trade-offs",
+    "detail": "Move files from Dropbox to a Nextcloud server you control, with desktop sync for your team.",
+    "link": "/blog/migrating-from-dropbox-to-nextcloud/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Heroku to Coolify: checklist, costs and trade-offs",
+    "detail": "Move apps and Postgres from Heroku dynos to a self-hosted Coolify server on a VPS.",
+    "link": "/blog/migrating-from-heroku-to-coolify/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Heroku to Dokku: checklist, costs and trade-offs",
+    "detail": "Replace Heroku with Dokku: the same git-push workflow on a single server you control.",
+    "link": "/blog/migrating-from-heroku-to-dokku/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Firebase to Supabase: checklist, costs and trade-offs",
+    "detail": "Move from Firestore and Firebase Auth to Postgres-based Supabase with SQL, row-level security and realtime.",
+    "link": "/blog/migrating-from-firebase-to-supabase/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Auth0 to Keycloak: checklist, costs and trade-offs",
+    "detail": "Self-host your identity provider with Keycloak: move users, clients and SSO connections without locking yourself in.",
+    "link": "/blog/migrating-from-auth0-to-keycloak/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Zapier to n8n: checklist, costs and trade-offs",
+    "detail": "Rebuild Zapier automations as n8n workflows you host yourself, removing per-task billing.",
+    "link": "/blog/migrating-from-zapier-to-n8n/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Postman to Bruno: checklist, costs and trade-offs",
+    "detail": "Move API collections to Bruno's plain-text format so your requests live in git, not in a cloud account.",
+    "link": "/blog/migrating-from-postman-to-bruno/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Notion to AFFiNE: checklist, costs and trade-offs",
+    "detail": "Move docs and databases from Notion to AFFiNE, a local-first workspace you can self-host.",
+    "link": "/blog/migrating-from-notion-to-affine/"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "posts",
+    "title": "New blog draft: Migrating from Intercom to Chatwoot: checklist, costs and trade-offs",
+    "detail": "Move your shared inbox and website chat to Chatwoot, self-hosted, and keep control of conversation data.",
+    "link": "/blog/migrating-from-intercom-to-chatwoot/"
+  }
+]

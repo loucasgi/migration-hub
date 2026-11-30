@@ -1,0 +1,264 @@
+[
+  {
+    "slug": "slack", "name": "Slack", "kind": "saas", "category": "team-chat",
+    "website": "https://slack.com", "license": "Proprietary",
+    "description": "Commercial team messaging with channels, huddles and hundreds of integrations.",
+    "pricing": { "model": "per-seat", "startingPrice": "Paid plans from roughly $8-9 per user/month (annual billing)", "freeTier": "Free plan with message history limits", "notes": "Free plan history limits make long-term archives expensive; paid plans are per active seat." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "free_unlimited_history": "no", "sso": "paid", "mobile": "yes", "e2ee": "partial" },
+    "dataExport": "Workspace export by owner (higher-tier plans for full history export)",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "mattermost", "name": "Mattermost", "kind": "oss", "category": "team-chat",
+    "website": "https://mattermost.com", "license": "MIT (Team Edition); source-available enterprise features",
+    "description": "Open-source Slack alternative you can run on your own servers, with a Slack import path.",
+    "pricing": { "model": "free", "startingPrice": "Free self-hosted Team Edition; paid Enterprise license for advanced features", "freeTier": "Self-hosted core is free", "notes": "You pay for the server and backups; check the current license for enterprise-only features." },
+    "selfHost": { "possible": "yes", "difficulty": "medium", "requirements": "2 vCPU, 4 GB RAM, PostgreSQL, Docker recommended", "docs": "https://docs.mattermost.com", "methods": ["docker", "kubernetes", "binary"] },
+    "features": { "selfhost": "yes", "free_unlimited_history": "yes", "sso": "partial", "mobile": "yes", "e2ee": "no" },
+    "dataExport": "Slack import tool (Slack export ZIP) and Mattermost bulk export",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "google-analytics", "name": "Google Analytics", "kind": "saas", "category": "web-analytics",
+    "website": "https://analytics.google.com", "license": "Proprietary",
+    "description": "Free web analytics from Google with deep ad-platform integration.",
+    "pricing": { "model": "free", "startingPrice": "Free (GA4 standard); GA360 enterprise pricing is custom", "freeTier": "Free", "notes": "The real cost is data sharing with Google and privacy/consent-banner overhead." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "cookieless": "no", "funnels": "yes", "api": "yes", "gdpr_friendly": "partial" },
+    "dataExport": "BigQuery export (GA360) or GA4 Data API",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "plausible", "name": "Plausible Analytics", "kind": "both", "category": "web-analytics",
+    "website": "https://plausible.io", "license": "AGPL-3.0 (Community Edition, self-hosted)",
+    "description": "Lightweight, privacy-focused analytics. Hosted plans or a free self-hosted Community Edition.",
+    "pricing": { "model": "usage", "startingPrice": "Hosted plans priced by monthly pageviews; Community Edition free to self-host", "freeTier": "Self-hosted Community Edition is free", "notes": "Hosted cost grows with pageviews; self-hosting removes that." },
+    "selfHost": { "possible": "yes", "difficulty": "easy", "requirements": "1 vCPU, 2 GB RAM, Docker, PostgreSQL + ClickHouse", "docs": "https://plausible.io/docs/self-hosting", "methods": ["docker"] },
+    "features": { "selfhost": "yes", "cookieless": "yes", "funnels": "yes", "api": "yes", "gdpr_friendly": "yes" },
+    "dataExport": "CSV export of stats from the dashboard and API",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "umami", "name": "Umami", "kind": "both", "category": "web-analytics",
+    "website": "https://umami.is", "license": "MIT",
+    "description": "Simple, MIT-licensed web analytics with a small footprint and an optional hosted cloud.",
+    "pricing": { "model": "free", "startingPrice": "Free self-hosted (MIT); Umami Cloud has paid plans", "freeTier": "Self-hosted is free", "notes": "Very low resource needs; works with PostgreSQL or MySQL." },
+    "selfHost": { "possible": "yes", "difficulty": "easy", "requirements": "1 vCPU, 1 GB RAM, Node.js + PostgreSQL or Docker", "docs": "https://umami.is/docs", "methods": ["docker", "node"] },
+    "features": { "selfhost": "yes", "cookieless": "yes", "funnels": "partial", "api": "yes", "gdpr_friendly": "yes" },
+    "dataExport": "CSV and API export",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "mailchimp", "name": "Mailchimp", "kind": "saas", "category": "email-marketing",
+    "website": "https://mailchimp.com", "license": "Proprietary",
+    "description": "Popular email marketing platform, priced by contact count.",
+    "pricing": { "model": "usage", "startingPrice": "Free tier limited by contacts; paid plans scale by contact count", "freeTier": "Limited free plan", "notes": "Per-contact pricing rises steeply as lists grow; check current contact tiers." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "automation": "yes", "templates": "yes", "api": "yes", "unlimited_subs": "no" },
+    "dataExport": "Audience CSV export",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "listmonk", "name": "listmonk", "kind": "oss", "category": "email-marketing",
+    "website": "https://listmonk.app", "license": "AGPL-3.0",
+    "description": "Self-hosted newsletter and mailing list manager, bring your own SMTP or SES.",
+    "pricing": { "model": "free", "startingPrice": "Free (AGPL-3.0); you pay for SMTP/SES sending", "freeTier": "Free", "notes": "Sending costs come from your SMTP provider, typically far lower than per-contact pricing." },
+    "selfHost": { "possible": "yes", "difficulty": "easy", "requirements": "1 vCPU, 1 GB RAM, PostgreSQL, Docker", "docs": "https://listmonk.app/docs", "methods": ["docker", "binary"] },
+    "features": { "selfhost": "yes", "automation": "partial", "templates": "yes", "api": "yes", "unlimited_subs": "yes" },
+    "dataExport": "CSV export of subscribers and campaigns",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "calendly", "name": "Calendly", "kind": "saas", "category": "scheduling",
+    "website": "https://calendly.com", "license": "Proprietary",
+    "description": "Booking and scheduling links for individuals and teams.",
+    "pricing": { "model": "per-seat", "startingPrice": "Free plan; paid plans per seat/month", "freeTier": "Free for single users (limited features)", "notes": "Advanced routing and integrations sit behind higher-priced seats." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "team_scheduling": "paid", "calendar_sync": "yes", "api": "paid", "payments": "paid" },
+    "dataExport": "Limited; API for event data",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "calcom", "name": "Cal.com", "kind": "both", "category": "scheduling",
+    "website": "https://cal.com", "license": "AGPL-3.0 (core); some enterprise features under a separate license",
+    "description": "Open-source scheduling infrastructure with team routing, payments and a hosted option.",
+    "pricing": { "model": "free", "startingPrice": "Free self-hosted; hosted plans available", "freeTier": "Self-hosted is free", "notes": "Check the license for enterprise-only modules before self-hosting commercially." },
+    "selfHost": { "possible": "yes", "difficulty": "medium", "requirements": "2 vCPU, 4 GB RAM, PostgreSQL, Node.js or Docker", "docs": "https://cal.com/docs", "methods": ["docker", "node"] },
+    "features": { "selfhost": "yes", "team_scheduling": "yes", "calendar_sync": "yes", "api": "yes", "payments": "yes" },
+    "dataExport": "Database dump (self-hosted) and API",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "dropbox", "name": "Dropbox", "kind": "saas", "category": "file-storage",
+    "website": "https://www.dropbox.com", "license": "Proprietary",
+    "description": "Cloud file storage and sync, paid by storage space and seats.",
+    "pricing": { "model": "per-seat", "startingPrice": "Free 2 GB; paid plans by storage and seats", "freeTier": "2 GB free", "notes": "Storage tiers and seat minimums drive cost for teams." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "desktop_sync": "yes", "e2ee": "partial", "office_editing": "yes", "versioning": "yes" },
+    "dataExport": "Download all files via desktop app or API",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "nextcloud", "name": "Nextcloud", "kind": "oss", "category": "file-storage",
+    "website": "https://nextcloud.com", "license": "AGPL-3.0",
+    "description": "Self-hosted file sync, sharing, calendar and office suite integration.",
+    "pricing": { "model": "free", "startingPrice": "Free self-hosted; paid support and hosting plans from partners", "freeTier": "Free", "notes": "Storage is limited by your disk; costs are server and backups." },
+    "selfHost": { "possible": "yes", "difficulty": "medium", "requirements": "2 vCPU, 4 GB RAM, PHP + database, Docker AIO image available", "docs": "https://docs.nextcloud.com", "methods": ["docker", "snap", "bare-metal"] },
+    "features": { "selfhost": "yes", "desktop_sync": "yes", "e2ee": "yes", "office_editing": "yes", "versioning": "yes" },
+    "dataExport": "Full filesystem and database backup",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "heroku", "name": "Heroku", "kind": "saas", "category": "paas",
+    "website": "https://www.heroku.com", "license": "Proprietary",
+    "description": "Managed platform-as-a-service for deploying apps with git push.",
+    "pricing": { "model": "usage", "startingPrice": "Paid dynos and add-ons billed per resource; no free tier for new accounts", "freeTier": "No free tier for new accounts", "notes": "Costs add up with dynos, Postgres and Redis add-ons." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "git_deploy": "yes", "databases": "yes", "ssl": "yes", "ui": "yes" },
+    "dataExport": "pg_dump for Postgres; app source from git",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "coolify", "name": "Coolify", "kind": "oss", "category": "paas",
+    "website": "https://coolify.io", "license": "Apache-2.0",
+    "description": "Self-hosted Heroku/Netlify alternative: deploy apps, databases and services on your own VPS.",
+    "pricing": { "model": "free", "startingPrice": "Free (Apache-2.0); you pay for the VPS", "freeTier": "Free", "notes": "A small VPS often costs less than a couple of paid dynos plus a managed Postgres." },
+    "selfHost": { "possible": "yes", "difficulty": "easy", "requirements": "2 vCPU, 2 GB RAM VPS, Docker; installs with one command", "docs": "https://coolify.io/docs", "methods": ["install-script"] },
+    "features": { "selfhost": "yes", "git_deploy": "yes", "databases": "yes", "ssl": "yes", "ui": "yes" },
+    "dataExport": "Backups of Postgres and volumes; config stored in Coolify's own database",
+    "limits": "Limited by your VPS resources, not by per-dyno billing.",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "dokku", "name": "Dokku", "kind": "oss", "category": "paas",
+    "website": "https://dokku.com", "license": "MIT",
+    "description": "Minimal Docker-powered PaaS on a single server, driven by git push.",
+    "pricing": { "model": "free", "startingPrice": "Free (MIT); you pay for the VPS", "freeTier": "Free", "notes": "Lightweight CLI-first alternative; no web dashboard by default." },
+    "selfHost": { "possible": "yes", "difficulty": "medium", "requirements": "1 vCPU, 1-2 GB RAM VPS, Docker", "docs": "https://dokku.com/docs", "methods": ["install-script", "package"] },
+    "features": { "selfhost": "yes", "git_deploy": "yes", "databases": "partial", "ssl": "yes", "ui": "no" },
+    "dataExport": "Plugin-based database dumps; app code in git",
+    "limits": "Single server; limited by VPS resources.",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "firebase", "name": "Firebase", "kind": "saas", "category": "baas",
+    "website": "https://firebase.google.com", "license": "Proprietary",
+    "description": "Google's backend platform: Firestore, authentication, hosting and cloud functions.",
+    "pricing": { "model": "usage", "startingPrice": "Spark (free) plan with quotas; Blaze pay-as-you-go", "freeTier": "Spark plan with daily quotas", "notes": "Reads, writes and bandwidth are billed per operation; costs can spike unexpectedly." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "sql": "no", "realtime": "yes", "auth": "yes", "storage": "yes" },
+    "dataExport": "Firestore export to Cloud Storage; Auth user export via Admin SDK",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "supabase", "name": "Supabase", "kind": "both", "category": "baas",
+    "website": "https://supabase.com", "license": "Apache-2.0 (core)",
+    "description": "Postgres-based backend with auth, storage and realtime, available hosted or self-hosted.",
+    "pricing": { "model": "usage", "startingPrice": "Free hosted tier; paid plans per project; self-hosting free", "freeTier": "Free hosted project with limits; self-hosting free", "notes": "Self-hosting the full stack takes real ops work; many teams start hosted and move later." },
+    "selfHost": { "possible": "yes", "difficulty": "hard", "requirements": "4 vCPU, 8 GB RAM, Docker Compose (about a dozen services)", "docs": "https://supabase.com/docs/guides/self-hosting", "methods": ["docker"] },
+    "features": { "selfhost": "yes", "sql": "yes", "realtime": "yes", "auth": "yes", "storage": "yes" },
+    "dataExport": "pg_dump of the Postgres database; storage bucket download",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "auth0", "name": "Auth0", "kind": "saas", "category": "auth",
+    "website": "https://auth0.com", "license": "Proprietary",
+    "description": "Hosted identity platform (Okta-owned) for login, SSO and MFA.",
+    "pricing": { "model": "usage", "startingPrice": "Free tier for small user counts; paid plans by monthly active users", "freeTier": "Free up to a monthly active user limit", "notes": "Pricing is by monthly active users and add-on features; enterprise features cost more." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "sso": "yes", "mfa": "yes", "social": "yes", "user_federation": "paid" },
+    "dataExport": "Bulk user export job (requires Management API access)",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "keycloak", "name": "Keycloak", "kind": "oss", "category": "auth",
+    "website": "https://www.keycloak.org", "license": "Apache-2.0",
+    "description": "Open-source identity and access management server.",
+    "pricing": { "model": "free", "startingPrice": "Free (Apache-2.0); you pay for hosting", "freeTier": "Free", "notes": "Scales well; administration is heavier than hosted identity." },
+    "selfHost": { "possible": "yes", "difficulty": "medium", "requirements": "2 vCPU, 2 GB RAM, Java runtime or container, PostgreSQL", "docs": "https://www.keycloak.org/documentation", "methods": ["docker", "kubernetes", "binary"] },
+    "features": { "selfhost": "yes", "sso": "yes", "mfa": "yes", "social": "yes", "user_federation": "yes" },
+    "dataExport": "Realm export (JSON) via CLI",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "zapier", "name": "Zapier", "kind": "saas", "category": "automation",
+    "website": "https://zapier.com", "license": "Proprietary",
+    "description": "No-code automation connecting thousands of apps, priced per task.",
+    "pricing": { "model": "usage", "startingPrice": "Free plan with limited tasks; paid plans by task volume", "freeTier": "Free plan with monthly task limit", "notes": "Per-task pricing scales fast for multi-step automations." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "unlimited_tasks": "no", "code_steps": "yes", "integrations": "yes", "ai_steps": "yes" },
+    "dataExport": "Export zap definitions",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "n8n", "name": "n8n", "kind": "both", "category": "automation",
+    "website": "https://n8n.io", "license": "Sustainable Use License (fair-code), not OSI open source",
+    "description": "Workflow automation you can self-host with code nodes and AI steps; execution-based pricing in cloud.",
+    "pricing": { "model": "free", "startingPrice": "Free self-hosted Community Edition; cloud plans by executions", "freeTier": "Self-hosted Community Edition free", "notes": "Fair-code license: check the terms if you resell or embed it." },
+    "selfHost": { "possible": "yes", "difficulty": "easy", "requirements": "1 vCPU, 1 GB RAM, Docker, optional PostgreSQL", "docs": "https://docs.n8n.io", "methods": ["docker", "npm"] },
+    "features": { "selfhost": "yes", "unlimited_tasks": "yes", "code_steps": "yes", "integrations": "yes", "ai_steps": "yes" },
+    "dataExport": "Export workflows as JSON",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "postman", "name": "Postman", "kind": "saas", "category": "api-client",
+    "website": "https://www.postman.com", "license": "Proprietary",
+    "description": "Popular API client with cloud sync, team workspaces and monitoring.",
+    "pricing": { "model": "per-seat", "startingPrice": "Free plan; paid plans per user/month", "freeTier": "Free for individuals with limits", "notes": "Cloud sync and team features are paywalled; many features need an account." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "git_friendly": "partial", "scripting": "yes", "collab_cloud": "yes", "free_team": "no" },
+    "dataExport": "Collection export as JSON",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "bruno", "name": "Bruno", "kind": "oss", "category": "api-client",
+    "website": "https://www.usebruno.com", "license": "MIT",
+    "description": "Offline-first API client that stores collections as plain files you can commit to git.",
+    "pricing": { "model": "free", "startingPrice": "Free (MIT)", "freeTier": "Free", "notes": "No account required; collaboration happens via git." },
+    "selfHost": { "possible": "partial", "difficulty": "easy", "requirements": "Desktop app; no server needed", "docs": "https://docs.usebruno.com", "methods": ["desktop"] },
+    "features": { "selfhost": "yes", "git_friendly": "yes", "scripting": "yes", "collab_cloud": "paid", "free_team": "yes" },
+    "dataExport": "Collections are already plain-text files",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "notion", "name": "Notion", "kind": "saas", "category": "wiki",
+    "website": "https://www.notion.com", "license": "Proprietary",
+    "description": "All-in-one workspace for docs, wikis and databases with realtime collaboration.",
+    "pricing": { "model": "per-seat", "startingPrice": "Free plan; paid plans per member/month", "freeTier": "Free for individuals with limits", "notes": "AI and advanced admin features are sold as add-ons." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "offline": "partial", "databases": "yes", "whiteboard": "partial", "realtime_collab": "yes" },
+    "dataExport": "Markdown/CSV export of pages and databases",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "affine", "name": "AFFiNE", "kind": "both", "category": "wiki",
+    "website": "https://affine.pro", "license": "MIT (community edition)",
+    "description": "Open-source workspace combining docs, whiteboards and databases, local-first with optional self-hosting.",
+    "pricing": { "model": "free", "startingPrice": "Free community edition; paid cloud plans", "freeTier": "Self-hosted community edition free", "notes": "Some collaboration features depend on the server edition." },
+    "selfHost": { "possible": "yes", "difficulty": "medium", "requirements": "2 vCPU, 4 GB RAM, Docker, PostgreSQL", "docs": "https://docs.affine.pro", "methods": ["docker"] },
+    "features": { "selfhost": "yes", "offline": "yes", "databases": "yes", "whiteboard": "yes", "realtime_collab": "yes" },
+    "dataExport": "Export pages as Markdown/HTML; workspace files stay local",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "intercom", "name": "Intercom", "kind": "saas", "category": "support",
+    "website": "https://www.intercom.com", "license": "Proprietary",
+    "description": "Customer messaging and support platform with AI agents and a help center.",
+    "pricing": { "model": "per-seat", "startingPrice": "Paid plans with per-seat and per-resolution AI pricing", "freeTier": "Limited trial", "notes": "AI resolution fees make costs unpredictable at scale." },
+    "selfHost": { "possible": "no", "difficulty": "n/a", "requirements": "Not self-hostable", "docs": null, "methods": [] },
+    "features": { "selfhost": "no", "shared_inbox": "yes", "widget": "yes", "bots": "yes", "channels": "yes" },
+    "dataExport": "Conversation export via API or CSV",
+    "lastVerified": null, "affiliate": null
+  },
+  {
+    "slug": "chatwoot", "name": "Chatwoot", "kind": "both", "category": "support",
+    "website": "https://www.chatwoot.com", "license": "MIT (community edition)",
+    "description": "Open-source customer engagement suite: shared inbox, website chat and multi-channel support.",
+    "pricing": { "model": "free", "startingPrice": "Free community edition (MIT); hosted plans available", "freeTier": "Self-hosted community edition free", "notes": "Enterprise features are under a separate license." },
+    "selfHost": { "possible": "yes", "difficulty": "medium", "requirements": "2 vCPU, 4 GB RAM, Docker, PostgreSQL and Redis", "docs": "https://www.chatwoot.com/docs/self-hosted", "methods": ["docker", "kubernetes"] },
+    "features": { "selfhost": "yes", "shared_inbox": "yes", "widget": "yes", "bots": "yes", "channels": "yes" },
+    "dataExport": "Database dump; CSV export of conversations",
+    "lastVerified": null, "affiliate": null
+  }
+]

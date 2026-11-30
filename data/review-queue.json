@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-11-30",
+  "staleAfterDays": 90,
+  "items": [
+    "tool \"slack\": never verified (lastVerified is null)",
+    "tool \"mattermost\": never verified (lastVerified is null)",
+    "tool \"google-analytics\": never verified (lastVerified is null)",
+    "tool \"plausible\": never verified (lastVerified is null)",
+    "tool \"umami\": never verified (lastVerified is null)",
+    "tool \"mailchimp\": never verified (lastVerified is null)",
+    "tool \"listmonk\": never verified (lastVerified is null)",
+    "tool \"calendly\": never verified (lastVerified is null)",
+    "tool \"calcom\": never verified (lastVerified is null)",
+    "tool \"dropbox\": never verified (lastVerified is null)",
+    "tool \"nextcloud\": never verified (lastVerified is null)",
+    "tool \"heroku\": never verified (lastVerified is null)",
+    "tool \"coolify\": never verified (lastVerified is null)",
+    "tool \"dokku\": never verified (lastVerified is null)",
+    "tool \"firebase\": never verified (lastVerified is null)",
+    "tool \"supabase\": never verified (lastVerified is null)",
+    "tool \"auth0\": never verified (lastVerified is null)",
+    "tool \"keycloak\": never verified (lastVerified is null)",
+    "tool \"zapier\": never verified (lastVerified is null)",
+    "tool \"n8n\": never verified (lastVerified is null)",
+    "tool \"postman\": never verified (lastVerified is null)",
+    "tool \"bruno\": never verified (lastVerified is null)",
+    "tool \"notion\": never verified (lastVerified is null)",
+    "tool \"affine\": never verified (lastVerified is null)",
+    "tool \"intercom\": never verified (lastVerified is null)",
+    "tool \"chatwoot\": never verified (lastVerified is null)"
+  ]
+}

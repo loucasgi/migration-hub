@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "slack-to-mattermost", "from": "slack", "to": "mattermost", "difficulty": "medium", "estimatedTime": "1-2 days (plus user onboarding)",
+    "summary": "Move a team from Slack to a self-hosted Mattermost server while keeping channels, users and history where possible.",
+    "dataMigration": "Export the Slack workspace (ZIP) and use Mattermost's Slack import. Attachments and very old history may need a separate archive.",
+    "checklist": [
+      "Provision a server (2 vCPU, 4 GB RAM) with Docker and a domain with TLS",
+      "Install Mattermost with PostgreSQL and configure SMTP for invitations",
+      "Export the Slack workspace data from the admin panel",
+      "Run the Slack import and verify channels, users and message counts",
+      "Map SSO / login method and invite users",
+      "Install mobile apps and reconnect integrations (webhooks, bots)",
+      "Set up nightly database and file backups",
+      "Announce cutover and archive Slack read-only"
+    ]
+  },
+  {
+    "slug": "google-analytics-to-plausible", "from": "google-analytics", "to": "plausible", "difficulty": "easy", "estimatedTime": "1-3 hours",
+    "summary": "Replace GA4 with a cookieless, privacy-friendly analytics tool that needs no consent banner in many jurisdictions.",
+    "dataMigration": "Historical GA data does not transfer. Export key reports to CSV for your records and start fresh with Plausible.",
+    "checklist": [
+      "Export key GA4 reports (landing pages, sources, conversions) to CSV",
+      "Deploy Plausible (self-hosted) or create a hosted site",
+      "Add the Plausible script to your site and remove the GA snippet",
+      "Define goals/custom events for conversions that matter",
+      "Review consent banner requirements with your legal advisor",
+      "Compare a week of traffic side by side to validate counts",
+      "Remove GA tags from your tag manager and unlink integrations"
+    ]
+  },
+  {
+    "slug": "google-analytics-to-umami", "from": "google-analytics", "to": "umami", "difficulty": "easy", "estimatedTime": "1-3 hours",
+    "summary": "Move from Google Analytics to a minimal, MIT-licensed analytics tool with very low hosting needs.",
+    "dataMigration": "Historical GA data does not transfer. Export reports to CSV before switching off.",
+    "checklist": [
+      "Export key GA4 reports to CSV",
+      "Deploy Umami with PostgreSQL (Docker or Node)",
+      "Create a website in Umami and copy the tracking script",
+      "Replace the GA script on your site and deploy",
+      "Set up event tracking for key actions",
+      "Compare traffic for one week and confirm",
+      "Retire GA property and tag manager tags"
+    ]
+  },
+  {
+    "slug": "mailchimp-to-listmonk", "from": "mailchimp", "to": "listmonk", "difficulty": "medium", "estimatedTime": "2-4 days",
+    "summary": "Stop paying per-contact fees: host your lists and campaigns with listmonk and send through an SMTP or SES provider.",
+    "dataMigration": "Export audiences as CSV and import into listmonk. Check consent records and unsubscribe status before importing.",
+    "checklist": [
+      "Export every audience and segment from Mailchimp as CSV",
+      "Confirm consent source and unsubscribes for each contact",
+      "Deploy listmonk with PostgreSQL and configure SMTP/SES",
+      "Set up SPF, DKIM and DMARC for your sending domain",
+      "Import subscribers and recreate lists",
+      "Rebuild key templates and automation (double opt-in, welcome series)",
+      "Send a test campaign and check deliverability",
+      "Cancel Mailchimp after the last scheduled campaign"
+    ]
+  },
+  {
+    "slug": "calendly-to-calcom", "from": "calendly", "to": "calcom", "difficulty": "medium", "estimatedTime": "1 day",
+    "summary": "Switch booking pages to Cal.com, either hosted or self-hosted, and keep team round-robin routing.",
+    "dataMigration": "Event types and availability are not exported automatically. Recreate event types and connect calendars again.",
+    "checklist": [
+      "List all event types and their durations, buffers and questions",
+      "Deploy Cal.com or create a hosted account",
+      "Recreate event types and team/round-robin rules",
+      "Connect Google/Outlook calendars and check conflicts",
+      "Set up email templates and reminders",
+      "Replace booking links on your website and email signature",
+      "Cancel Calendly once active bookings are migrated"
+    ]
+  },
+  {
+    "slug": "dropbox-to-nextcloud", "from": "dropbox", "to": "nextcloud", "difficulty": "medium", "estimatedTime": "2-5 days (depends on data size)",
+    "summary": "Move files from Dropbox to a Nextcloud server you control, with desktop sync for your team.",
+    "dataMigration": "Download folders from Dropbox (or use rclone) and upload into Nextcloud, preserving folder structure. Shared links must be recreated.",
+    "checklist": [
+      "Estimate total data size and check free disk space on the server",
+      "Deploy Nextcloud (Docker AIO) with HTTPS and external storage if needed",
+      "Copy files with rclone (Dropbox remote to Nextcloud WebDAV)",
+      "Verify file counts and checksums on a sample",
+      "Install desktop sync client and onboard users",
+      "Recreate shared folders and permissions",
+      "Set up backups for data and database",
+      "Pause Dropbox sync and cancel after 30 days of parallel running"
+    ]
+  },
+  {
+    "slug": "heroku-to-coolify", "from": "heroku", "to": "coolify", "difficulty": "medium", "estimatedTime": "1-3 days per app",
+    "summary": "Move apps and Postgres from Heroku dynos to a self-hosted Coolify server on a VPS.",
+    "dataMigration": "Dump the Heroku Postgres database with pg_dump and restore it into a Coolify-managed database. Set environment variables again.",
+    "checklist": [
+      "Buy a VPS (2 vCPU, 2-4 GB RAM) and install Coolify",
+      "Connect your Git provider and create a project",
+      "Dump Heroku Postgres with pg_dump and restore on the VPS",
+      "Copy config vars into Coolify environment settings",
+      "Point the Dockerfile or buildpack deploy at the repository",
+      "Update DNS and verify SSL certificates",
+      "Monitor for a week, then remove Heroku apps"
+    ]
+  },
+  {
+    "slug": "heroku-to-dokku", "from": "heroku", "to": "dokku", "difficulty": "medium", "estimatedTime": "1-2 days per app",
+    "summary": "Replace Heroku with Dokku: the same git-push workflow on a single server you control.",
+    "dataMigration": "Dump Heroku Postgres and restore with the Dokku Postgres plugin. Set config again with dokku config:set.",
+    "checklist": [
+      "Provision a VPS with Docker and install Dokku",
+      "Add your SSH key and set the global domain",
+      "Create the app and Postgres service (plugin)",
+      "Restore the pg_dump into the new database",
+      "Set environment variables with dokku config:set",
+      "Add a git remote and push to deploy",
+      "Enable Let's Encrypt and update DNS"
+    ]
+  },
+  {
+    "slug": "firebase-to-supabase", "from": "firebase", "to": "supabase", "difficulty": "hard", "estimatedTime": "1-3 weeks",
+    "summary": "Move from Firestore and Firebase Auth to Postgres-based Supabase with SQL, row-level security and realtime.",
+    "dataMigration": "Firestore is document-based; model collections as tables. Export Auth users, then re-hash or force password resets. Move files from Cloud Storage to Supabase Storage.",
+    "checklist": [
+      "Export Firestore collections (JSON) and list security rules",
+      "Design a Postgres schema and map document references to foreign keys",
+      "Create Supabase project and enable row-level security",
+      "Import data with a script and verify counts",
+      "Export Firebase Auth users and plan password reset / magic link flow",
+      "Move files from Cloud Storage to Supabase Storage",
+      "Rewrite client SDK calls and realtime subscriptions",
+      "Cut over with a short write freeze and monitor errors"
+    ]
+  },
+  {
+    "slug": "auth0-to-keycloak", "from": "auth0", "to": "keycloak", "difficulty": "hard", "estimatedTime": "2-4 weeks",
+    "summary": "Self-host your identity provider with Keycloak: move users, clients and SSO connections without locking yourself in.",
+    "dataMigration": "Export users via the Management API. Password hashes usually cannot be exported, so plan forced resets or a lazy-migration hook.",
+    "checklist": [
+      "Inventory applications, callback URLs and social connections",
+      "Deploy Keycloak with PostgreSQL behind TLS and a reverse proxy",
+      "Recreate realms, clients and roles",
+      "Import users and handle password migration (lazy hook or reset)",
+      "Recreate social and enterprise SSO identity providers",
+      "Update application OIDC configuration and test login/logout",
+      "Plan MFA enrollment for users",
+      "Decommission Auth0 tenant after the cutover window"
+    ]
+  },
+  {
+    "slug": "zapier-to-n8n", "from": "zapier", "to": "n8n", "difficulty": "medium", "estimatedTime": "1-5 days (depends on zap count)",
+    "summary": "Rebuild Zapier automations as n8n workflows you host yourself, removing per-task billing.",
+    "dataMigration": "Zapier zaps do not export to n8n directly. Rebuild each zap as a workflow and re-authenticate each app connection.",
+    "checklist": [
+      "List all active zaps, their triggers and task volume",
+      "Deploy n8n with Docker, HTTPS and a database",
+      "Rebuild each zap as a workflow, starting with the highest-volume ones",
+      "Re-create credentials for each integration",
+      "Run in parallel and compare outputs for a week",
+      "Turn off the Zapier zap as each n8n workflow goes live",
+      "Set up backups for workflows and credentials"
+    ]
+  },
+  {
+    "slug": "postman-to-bruno", "from": "postman", "to": "bruno", "difficulty": "easy", "estimatedTime": "2-6 hours",
+    "summary": "Move API collections to Bruno's plain-text format so your requests live in git, not in a cloud account.",
+    "dataMigration": "Export Postman collections and environments as JSON and convert with the Bruno importer. Review environment secrets manually.",
+    "checklist": [
+      "Export collections and environments from Postman as JSON",
+      "Import into Bruno via the Postman importer",
+      "Move secrets into local environment files and out of git",
+      "Recreate pre-request and test scripts where needed",
+      "Commit the collections folder to your repository",
+      "Tell the team to switch and archive the Postman workspace"
+    ]
+  },
+  {
+    "slug": "notion-to-affine", "from": "notion", "to": "affine", "difficulty": "medium", "estimatedTime": "1-3 days",
+    "summary": "Move docs and databases from Notion to AFFiNE, a local-first workspace you can self-host.",
+    "dataMigration": "Export Notion pages as Markdown/CSV and import into AFFiNE. Databases and embedded content may need manual rebuilding.",
+    "checklist": [
+      "Export the Notion workspace as Markdown and CSV",
+      "Install AFFiNE desktop app or deploy the self-hosted server",
+      "Import pages and check formatting, links and images",
+      "Rebuild databases and views that Markdown cannot carry",
+      "Fix internal links and re-embed key media",
+      "Set up user access and backups",
+      "Announce the switch and make Notion read-only"
+    ]
+  },
+  {
+    "slug": "intercom-to-chatwoot", "from": "intercom", "to": "chatwoot", "difficulty": "medium", "estimatedTime": "2-5 days",
+    "summary": "Move your shared inbox and website chat to Chatwoot, self-hosted, and keep control of conversation data.",
+    "dataMigration": "Export conversations via Intercom's export and import them as CSV or recreate key threads. Historical data rarely imports one-to-one.",
+    "checklist": [
+      "Export conversations, contacts and help-center articles from Intercom",
+      "Deploy Chatwoot with PostgreSQL, Redis and HTTPS",
+      "Create inboxes for website chat, email and social channels",
+      "Install the Chatwoot widget script and remove the Intercom snippet",
+      "Recreate canned responses, automations and team assignments",
+      "Run both tools for a week and monitor missed messages",
+      "Cancel Intercom after the contract end date"
+    ]
+  }
+]
