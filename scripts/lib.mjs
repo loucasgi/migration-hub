@@ -11,6 +11,8 @@ export const FEATURE_VALUES = ["yes", "partial", "paid", "no"];
 export const KINDS = ["saas", "oss", "both"];
 export const SELF_HOST = ["yes", "partial", "no"];
 export const STALE_DAYS = 90;
+// Category colours. Each category must use a different one. Matching classes live in src/lib/colors.ts.
+export const CATEGORY_COLORS = ["indigo", "sky", "pink", "amber", "teal", "violet", "emerald", "red", "orange", "lime", "slate", "cyan"];
 
 export function readJson(name, fallback = undefined) {
   const file = join(DATA_DIR, name);
@@ -48,6 +50,12 @@ export function validate(data) {
   const { categories, tools, migrations } = data;
 
   const catSlugs = new Set(categories.map((c) => c.slug));
+  const usedColors = new Map();
+  for (const c of categories) {
+    if (!CATEGORY_COLORS.includes(c.color)) errors.push(`category "${c.slug}": color must be one of ${CATEGORY_COLORS.join(", ")}`);
+    if (usedColors.has(c.color)) errors.push(`category "${c.slug}": color "${c.color}" is already used by "${usedColors.get(c.color)}"`);
+    usedColors.set(c.color, c.slug);
+  }
   const catFeatures = Object.fromEntries(
     categories.map((c) => [c.slug, new Set(c.features.map((f) => f.key))])
   );

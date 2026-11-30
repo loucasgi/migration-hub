@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { type FeatureValue, labelFor, type Tool, categoryBySlug } from "@/lib/content";
+import { paletteFor } from "@/lib/colors";
 
 const kindLabel = { saas: "Proprietary SaaS", oss: "Open source", both: "Open source + hosted" } as const;
 
@@ -37,10 +38,11 @@ export function SelfHostBadge({ possible }: { possible: Tool["selfHost"]["possib
 
 export function ToolCard({ tool }: { tool: Tool }) {
   const cat = categoryBySlug(tool.category);
+  const pal = paletteFor(cat?.color ?? "");
   return (
     <Link
       href={`/tools/${tool.slug}/`}
-      className="group flex flex-col gap-2 rounded-xl border border-stone-200 bg-white p-4 transition hover:border-emerald-400 hover:shadow-sm"
+      className={`group flex flex-col gap-2 rounded-xl border border-l-4 border-stone-200 bg-white p-4 transition hover:shadow-sm ${pal.accent}`}
     >
       <div className="flex items-center justify-between gap-2">
         <h3 className="font-semibold text-stone-900 group-hover:text-emerald-800">{tool.name}</h3>
@@ -49,7 +51,10 @@ export function ToolCard({ tool }: { tool: Tool }) {
       <p className="text-sm text-stone-600">{tool.description}</p>
       <div className="mt-auto flex flex-wrap items-center gap-2 pt-2 text-xs text-stone-500">
         <SelfHostBadge possible={tool.selfHost.possible} />
-        <span>{cat?.name}</span>
+        <span className={`inline-flex items-center gap-1.5 rounded-full px-2 py-0.5 ring-1 ring-inset ${pal.badge}`}>
+          <span className={`h-2 w-2 rounded-full ${pal.dot}`} aria-hidden />
+          {cat?.name}
+        </span>
       </div>
     </Link>
   );

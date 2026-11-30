@@ -3,144 +3,336 @@
     "slug": "team-chat",
     "name": "Team chat",
     "description": "Real-time messaging for teams. Replace per-seat chat SaaS with a self-hosted server.",
+    "color": "indigo",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "free_unlimited_history", "label": "Unlimited message history (free)" },
-      { "key": "sso", "label": "SSO / SAML (free)" },
-      { "key": "mobile", "label": "Native mobile apps" },
-      { "key": "e2ee", "label": "End-to-end encryption" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "free_unlimited_history",
+        "label": "Unlimited message history (free)"
+      },
+      {
+        "key": "sso",
+        "label": "SSO / SAML (free)"
+      },
+      {
+        "key": "mobile",
+        "label": "Native mobile apps"
+      },
+      {
+        "key": "e2ee",
+        "label": "End-to-end encryption"
+      }
     ]
   },
   {
     "slug": "web-analytics",
     "name": "Web analytics",
     "description": "Privacy-friendly website analytics without cookie banners or per-event billing.",
+    "color": "sky",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "cookieless", "label": "Cookieless tracking" },
-      { "key": "funnels", "label": "Funnels / goals" },
-      { "key": "api", "label": "Public API" },
-      { "key": "gdpr_friendly", "label": "GDPR-friendly by default" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "cookieless",
+        "label": "Cookieless tracking"
+      },
+      {
+        "key": "funnels",
+        "label": "Funnels / goals"
+      },
+      {
+        "key": "api",
+        "label": "Public API"
+      },
+      {
+        "key": "gdpr_friendly",
+        "label": "GDPR-friendly by default"
+      }
     ]
   },
   {
     "slug": "email-marketing",
     "name": "Email marketing",
     "description": "Newsletters and campaigns. Self-hosted tools avoid subscriber-based pricing.",
+    "color": "pink",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "automation", "label": "Automation workflows" },
-      { "key": "templates", "label": "Drag-and-drop templates" },
-      { "key": "api", "label": "Public API" },
-      { "key": "unlimited_subs", "label": "No subscriber-based pricing" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "automation",
+        "label": "Automation workflows"
+      },
+      {
+        "key": "templates",
+        "label": "Drag-and-drop templates"
+      },
+      {
+        "key": "api",
+        "label": "Public API"
+      },
+      {
+        "key": "unlimited_subs",
+        "label": "No subscriber-based pricing"
+      }
     ]
   },
   {
     "slug": "scheduling",
     "name": "Scheduling",
     "description": "Booking pages and calendar scheduling.",
+    "color": "amber",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "team_scheduling", "label": "Team / round-robin scheduling" },
-      { "key": "calendar_sync", "label": "Calendar sync" },
-      { "key": "api", "label": "Public API" },
-      { "key": "payments", "label": "Paid bookings" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "team_scheduling",
+        "label": "Team / round-robin scheduling"
+      },
+      {
+        "key": "calendar_sync",
+        "label": "Calendar sync"
+      },
+      {
+        "key": "api",
+        "label": "Public API"
+      },
+      {
+        "key": "payments",
+        "label": "Paid bookings"
+      }
     ]
   },
   {
     "slug": "file-storage",
     "name": "File storage & sync",
     "description": "Cloud drive and file sync you can host on your own disk or VPS.",
+    "color": "teal",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "desktop_sync", "label": "Desktop sync client" },
-      { "key": "e2ee", "label": "End-to-end encryption" },
-      { "key": "office_editing", "label": "Online document editing" },
-      { "key": "versioning", "label": "File versioning" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "desktop_sync",
+        "label": "Desktop sync client"
+      },
+      {
+        "key": "e2ee",
+        "label": "End-to-end encryption"
+      },
+      {
+        "key": "office_editing",
+        "label": "Online document editing"
+      },
+      {
+        "key": "versioning",
+        "label": "File versioning"
+      }
     ]
   },
   {
     "slug": "paas",
     "name": "Hosting / PaaS",
     "description": "Deploy apps with git push. Run your own Heroku-style platform on a VPS.",
+    "color": "violet",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "git_deploy", "label": "Git push deploys" },
-      { "key": "databases", "label": "Managed databases" },
-      { "key": "ssl", "label": "Automatic SSL" },
-      { "key": "ui", "label": "Web dashboard" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "git_deploy",
+        "label": "Git push deploys"
+      },
+      {
+        "key": "databases",
+        "label": "Managed databases"
+      },
+      {
+        "key": "ssl",
+        "label": "Automatic SSL"
+      },
+      {
+        "key": "ui",
+        "label": "Web dashboard"
+      }
     ]
   },
   {
     "slug": "baas",
     "name": "Backend-as-a-service",
     "description": "Auth, database and storage backends. Move from closed BaaS to open, portable Postgres.",
+    "color": "emerald",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "sql", "label": "SQL database" },
-      { "key": "realtime", "label": "Realtime subscriptions" },
-      { "key": "auth", "label": "Built-in auth" },
-      { "key": "storage", "label": "File storage" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "sql",
+        "label": "SQL database"
+      },
+      {
+        "key": "realtime",
+        "label": "Realtime subscriptions"
+      },
+      {
+        "key": "auth",
+        "label": "Built-in auth"
+      },
+      {
+        "key": "storage",
+        "label": "File storage"
+      }
     ]
   },
   {
     "slug": "auth",
     "name": "Authentication & identity",
     "description": "Login, SSO and user management. Self-host an identity provider instead of paying per monthly active user.",
+    "color": "red",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "sso", "label": "SAML / OIDC SSO" },
-      { "key": "mfa", "label": "MFA" },
-      { "key": "social", "label": "Social login" },
-      { "key": "user_federation", "label": "User federation (LDAP/AD)" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "sso",
+        "label": "SAML / OIDC SSO"
+      },
+      {
+        "key": "mfa",
+        "label": "MFA"
+      },
+      {
+        "key": "social",
+        "label": "Social login"
+      },
+      {
+        "key": "user_federation",
+        "label": "User federation (LDAP/AD)"
+      }
     ]
   },
   {
     "slug": "automation",
     "name": "Workflow automation",
     "description": "Connect apps and automate workflows. Self-host to avoid per-task billing.",
+    "color": "orange",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "unlimited_tasks", "label": "No per-task limits when self-hosted" },
-      { "key": "code_steps", "label": "Custom code steps" },
-      { "key": "integrations", "label": "Large integration catalog" },
-      { "key": "ai_steps", "label": "AI / LLM steps" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "unlimited_tasks",
+        "label": "No per-task limits when self-hosted"
+      },
+      {
+        "key": "code_steps",
+        "label": "Custom code steps"
+      },
+      {
+        "key": "integrations",
+        "label": "Large integration catalog"
+      },
+      {
+        "key": "ai_steps",
+        "label": "AI / LLM steps"
+      }
     ]
   },
   {
     "slug": "api-client",
     "name": "API clients",
     "description": "Test and document HTTP APIs. Offline-first, git-friendly alternatives to cloud-synced tools.",
+    "color": "lime",
     "features": [
-      { "key": "selfhost", "label": "Works offline / no account" },
-      { "key": "git_friendly", "label": "Plain-text files for git" },
-      { "key": "scripting", "label": "Scripting / tests" },
-      { "key": "collab_cloud", "label": "Cloud collaboration" },
-      { "key": "free_team", "label": "Free for teams" }
+      {
+        "key": "selfhost",
+        "label": "Works offline / no account"
+      },
+      {
+        "key": "git_friendly",
+        "label": "Plain-text files for git"
+      },
+      {
+        "key": "scripting",
+        "label": "Scripting / tests"
+      },
+      {
+        "key": "collab_cloud",
+        "label": "Cloud collaboration"
+      },
+      {
+        "key": "free_team",
+        "label": "Free for teams"
+      }
     ]
   },
   {
     "slug": "wiki",
     "name": "Notes & wikis",
     "description": "Docs, wikis and workspaces. Self-hosted or local-first alternatives to cloud workspaces.",
+    "color": "slate",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "offline", "label": "Offline / local-first" },
-      { "key": "databases", "label": "Databases / tables" },
-      { "key": "whiteboard", "label": "Whiteboard" },
-      { "key": "realtime_collab", "label": "Realtime collaboration" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "offline",
+        "label": "Offline / local-first"
+      },
+      {
+        "key": "databases",
+        "label": "Databases / tables"
+      },
+      {
+        "key": "whiteboard",
+        "label": "Whiteboard"
+      },
+      {
+        "key": "realtime_collab",
+        "label": "Realtime collaboration"
+      }
     ]
   },
   {
     "slug": "support",
     "name": "Customer support & chat widgets",
     "description": "Live chat, inbox and helpdesk. Self-host the inbox and avoid per-seat pricing.",
+    "color": "cyan",
     "features": [
-      { "key": "selfhost", "label": "Self-hostable" },
-      { "key": "shared_inbox", "label": "Shared inbox" },
-      { "key": "widget", "label": "Website chat widget" },
-      { "key": "bots", "label": "Bots / automation" },
-      { "key": "channels", "label": "Multi-channel (email, social)" }
+      {
+        "key": "selfhost",
+        "label": "Self-hostable"
+      },
+      {
+        "key": "shared_inbox",
+        "label": "Shared inbox"
+      },
+      {
+        "key": "widget",
+        "label": "Website chat widget"
+      },
+      {
+        "key": "bots",
+        "label": "Bots / automation"
+      },
+      {
+        "key": "channels",
+        "label": "Multi-channel (email, social)"
+      }
     ]
   }
 ]
